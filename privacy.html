@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duebell Shift Privacy Policy / プライバシーポリシー</title>
+<style>
+  /* Duebell Fleet の privacy.html と同じ構成。色はアプリの画面（生成り・墨・朱）に揃える */
+  :root { --ink:#2B2A26; --accent:#B8432F; --line:#CFC8B8; --soft:#6B665C; --paper:#F4F1EA; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI","Meiryo","Yu Gothic UI",system-ui,sans-serif;
+    color: var(--ink); line-height: 1.75; margin: 0;
+    background: var(--paper);
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 22px 64px; }
+  header { border-bottom: 3px solid var(--ink); padding-bottom: 14px; margin-bottom: 8px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h1 .brand { font-family: "Bahnschrift","Segoe UI",sans-serif; letter-spacing: 1px; }
+  .meta { color: var(--soft); font-size: .9rem; }
+  .summary { background:#FBF9F4; border:1px solid var(--line); border-left:5px solid var(--accent);
+             border-radius:6px; padding:12px 16px; margin:16px 0; font-weight:600; }
+  h2 { color: var(--accent); font-size: 1.25rem; margin: 40px 0 6px; }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; border-left: 4px solid var(--accent); padding-left: 8px; }
+  p, li { font-size: .98rem; }
+  code { background:#ECE7DC; padding:1px 6px; border-radius:4px; font-family:Consolas,monospace; font-size:.9em; word-break: break-all; }
+  hr { border:none; border-top:1px solid var(--line); margin:36px 0; }
+  .lang-divider { text-align:center; color:var(--soft); font-size:.85rem; letter-spacing:2px; margin:8px 0; }
+  footer { margin-top: 40px; color: var(--soft); font-size:.85rem; text-align:center; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><span class="brand">Duebell Shift</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
+    <div class="meta">最終更新日 / Last updated: 2026-12-03 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+  </header>
+
+  <!-- ================= 日本語 ================= -->
+  <h2>日本語</h2>
+  <h3>はじめに</h3>
+  <p>Duebell Shift（以下「本アプリ」）は、交代勤務がある事業所で月間のシフト表を作り、連続勤務・勤務の間隔・必要人数・資格者の数などの条件に照らして確かめ、組んだシフトから時間外労働の見込みを出す Windows 用のデスクトップアプリです。本ポリシーは、本アプリにおける情報の取り扱いを説明します。</p>
+  <div class="summary">本アプリは個人情報を一切収集・送信・共有しません。入力・取り込みしたデータはすべて利用者のデバイス（または利用者が指定したフォルダ）内にのみ保存されます。</div>
+
+  <h3>1. 収集する情報</h3>
+  <ul>
+    <li>本アプリは利用者の個人情報を収集しません。</li>
+    <li>利用者が入力または取り込んだ次のデータは、利用者のデバイス内のデータベースファイルにのみ保存されます。既定は「ドキュメント」フォルダの <code>DuebellShift\duebell_hours.db</code> です。Duebell Hours のデータベース（<code>DuebellHours\duebell_hours.db</code>）があればそれを使い、利用者が指定した共有フォルダなどに置くこともできます：
+      <ul>
+        <li>従業員の情報（氏名、社員番号、部署、入社日、週所定労働日数・時間。Duebell Hours と同じ台帳）と、シフト用の情報（グループ、できない勤務、月の勤務回数・夜勤回数の上限と下限、固定の休みの曜日）</li>
+        <li>簡易の資格とその保有者</li>
+        <li>勤務の種類（記号・名称・時刻・休憩・色など）、必要人数、ルール、会社の休日</li>
+        <li>シフト表（期間・人ごと・日ごとの勤務と固定の印）、保存した版、前の期間の引き継ぎ</li>
+        <li>希望休・希望の勤務・避けたい勤務とその強さ、メモ</li>
+        <li>確定したシフトから計算した月ごとの予定労働時間・予定時間外（Duebell Hours の「予定」欄）</li>
+        <li>自動・手動のバックアップ（データベースと同じ場所の backup フォルダ）</li>
+      </ul>
+    </li>
+    <li>閲覧専用で開いた PC から希望休を入力すると、受け箱に入力した PC の名前・Windows のユーザー名・時刻が記録されます。編集する人が「誰がいつ入れたか」を確かめて取り込むためだけに使います。</li>
+    <li>取り込みに使った希望休の Excel ファイルは読み取るだけで、本アプリが書き換えたり写しを作ったりすることはありません。</li>
+    <li>次回起動時に同じ状態で開く目的で、同意した免責事項の版・ウィンドウの位置と大きさ・右と下の欄の大きさ・開いていた期間・データベースの場所・表示済みの案内が、本アプリの設定ファイル（<code>duebell_hours.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます。</li>
+    <li>共有フォルダで使う場合、同時編集を防ぐためのロックファイル（<code>duebell_hours.lock</code>。Duebell Hours と共通）に、編集中の PC 名・Windows のユーザー名・時刻が書かれます。これは同じフォルダを使う利用者に「誰が編集中か」を示すためだけに使われます。</li>
+    <li>これらのファイルが外部へ送信されることはなく、開発者がアクセスすることもできません。</li>
+  </ul>
+
+  <h3>2. 利用目的</h3>
+  <p>上記のデータは、本アプリの機能（シフト表の下書きの作成と手直し、条件の違反と人数の不足の確認、集計と公平性、時間外労働の見込み、掲示用・個人別の印刷と CSV・Excel の出力、表示・設定の復元、共有フォルダでのロック）を提供するためだけに使われます。それ以外の目的には使われません。</p>
+  <p>従業員の氏名や勤務の予定は、利用者（会社）が自らの労務管理のために扱う情報です。その取り扱いは利用者の社内規程と個人情報保護法などの法令に従ってください。</p>
+
+  <h3>3. ネットワーク・オンラインサービス</h3>
+  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。スタッフのスマートフォンや勤怠のクラウドサービスとのデータ連携も行いません。</p>
+  <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは Microsoft のプライバシーに関する声明に従います。</p>
+  <p>［ヘルプ］の「G-Works のサイト（シリーズのアプリの一覧）」と Duebell Hours・Duebell Skill・Duebell Leave の項目は、利用者が押したときだけ、既定のブラウザーで G-Works のサイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を、または Microsoft Store アプリで姉妹アプリの製品ページ（開けないときは <code>https://apps.microsoft.com/detail/</code> の同じページ）を開きます。起動時に自動で開くことはありません。Store のページの URL には、本アプリから来たことを示す目印 <code>cid=shiftapp</code> だけが付きます（Microsoft Partner Center のキャンペーン集計に使われます）。本アプリからシフト表・従業員の情報・利用状況などを送ることはありません。開いた先のサイトでの情報の取り扱いは、それぞれのサイトのポリシーに従います。</p>
+
+  <h3>4. 第三者への提供</h3>
+  <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
+
+  <h3>5. 書き出し機能について</h3>
+  <p>掲示用シフト表・個人別の勤務予定（PDF・印刷用 HTML）、勤怠システム向け CSV、Excel、希望休の回収用 Excel への書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML と PDF を作る途中のファイルは一時フォルダ）です。PDF は Windows に入っている Microsoft Edge をインターネットに接続しない印刷の機能として使って作ります。本アプリが自動で送信することはありません。</p>
+
+  <h3>6. データの保存期間と削除</h3>
+  <p>データは、利用者が削除するまで保存されます。本アプリをアンインストールしても、業務データを失わないようデータベースとバックアップ（「ドキュメント」フォルダの DuebellShift または DuebellHours）は残ります。不要になったら利用者がフォルダごと削除してください（Duebell Hours と共有している場合は、Hours のデータも消えることに注意してください）。設定ファイルはアンインストール時に削除されます。</p>
+
+  <h3>7. セキュリティ</h3>
+  <p>データは利用者のデバイスまたは利用者が指定したフォルダにのみ保存されるため、その安全性は利用者のデバイス・ネットワークのセキュリティ対策に依存します。共有フォルダに置く場合は、アクセスできる人をシフトと労務の担当者に限ってください。</p>
+
+  <h3>8. 子どものプライバシー</h3>
+  <p>本アプリは、子どもを含むいかなる利用者からも情報を収集しません。</p>
+
+  <h3>9. 本ポリシーの変更</h3>
+  <p>本ポリシーは必要に応じて改定することがあります。最新版はこのページに掲載します。</p>
+
+  <h3>10. お問い合わせ</h3>
+  <p>本ポリシーや本アプリに関するお問い合わせ先：<a href="mailto:G.Works.902@gmail.com">G.Works.902@gmail.com</a></p>
+
+  <hr>
+  <div class="lang-divider">— ENGLISH —</div>
+
+  <!-- ================= English ================= -->
+  <h2>English</h2>
+  <h3>Introduction</h3>
+  <p>Duebell Shift ("the App") is a Windows desktop application for workplaces with shift work. It drafts a monthly shift roster, checks it against conditions such as consecutive working days, the rest between shifts, the number of staff and qualified staff needed, and estimates the overtime the roster would cause. This policy explains how the App handles information.</p>
+  <div class="summary">The App does not collect, transmit, or share any personal data. Everything you enter or import is stored only on your device (or in a folder you choose).</div>
+
+  <h3>1. Information we collect</h3>
+  <ul>
+    <li>The App does not collect any personal information.</li>
+    <li>The data you enter or import is stored in a database file on your device: by default <code>DuebellShift\duebell_hours.db</code> in your Documents folder, or the Duebell Hours database (<code>DuebellHours\duebell_hours.db</code>) when it exists, or another location you choose, such as a shared folder:
+      <ul>
+        <li>Employees (name, employee number, department, hire date, scheduled working days and hours; the same register as Duebell Hours) and their roster settings (group, shifts they cannot work, monthly limits on shifts and night shifts, fixed days off)</li>
+        <li>Simple qualifications and who holds them</li>
+        <li>Shift types (symbol, name, times, break, colour), staffing requirements, rules and company holidays</li>
+        <li>Rosters (period, the shift of each person on each day and whether it is fixed), saved versions and the days carried over from the previous period</li>
+        <li>Requests for days off, preferred and avoided shifts, their strength and notes</li>
+        <li>The planned monthly working hours and overtime computed from a final roster (the "planned" column of Duebell Hours)</li>
+        <li>Automatic and manual backups (a backup folder next to the database)</li>
+      </ul>
+    </li>
+    <li>When a request for a day off is entered on a PC that opened the database read-only, the inbox records that PC's name, the Windows user name and the time, so that the person editing can see who entered it before taking it in.</li>
+    <li>Excel files of requests are only read; the App neither changes nor copies them.</li>
+    <li>To open the App the way you left it, the version of the accepted disclaimer, the window position and size, the size of the side and bottom panes, the period that was open, the database location and which notices have been shown are stored in the App's settings file (<code>duebell_hours.ini</code>; in the Microsoft Store version, in the App's own storage).</li>
+    <li>When the database is in a shared folder, a lock file (<code>duebell_hours.lock</code>, shared with Duebell Hours) records the editing PC's name, the Windows user name and the time, to prevent simultaneous editing. It is used only to show other users of the same folder who is editing.</li>
+    <li>These files never leave your device, and the developer cannot access them.</li>
+  </ul>
+
+  <h3>2. How we use information</h3>
+  <p>The data is used only to provide the App's functionality (drafting and editing rosters, checking rule violations and shortages, statistics and fairness, overtime estimates, printing and exporting, restoring the display and settings, and locking a shared database). It is not used for any other purpose.</p>
+  <p>Employee names and schedules are information that you, the company, handle for your own labour management; handle them according to your internal rules and the applicable data protection laws.</p>
+
+  <h3>3. Network and online services</h3>
+  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts. It exchanges no data with staff smartphones or cloud attendance services.</p>
+  <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the Microsoft Privacy Statement applies.</p>
+  <p>Help &gt; "G-Works website (all our apps)" and the Duebell Hours, Duebell Skill and Duebell Leave items open, only when you click them, the G-Works website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser, or a sister app's product page in the Microsoft Store app (or the same page at <code>https://apps.microsoft.com/detail/</code> if the Store app cannot be opened). Nothing is opened at start-up. The Store page address carries only the marker <code>cid=shiftapp</code>, which tells Microsoft Partner Center's campaign report that the visit came from this App. The App sends no rosters, employee information or usage data. The sites you open have their own privacy policies.</p>
+
+  <h3>4. Sharing with third parties</h3>
+  <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
+
+  <h3>5. Export features</h3>
+  <p>Export of the posting roster and personal schedules (PDF and printable HTML), CSV for attendance systems, Excel and the Excel sheet for collecting requests runs only when you ask for it, and writes to the location you choose (printable HTML and intermediate files for PDF go to the temporary folder). PDFs are made with the print function of Microsoft Edge on your PC, without going online. The App never transmits anything.</p>
+
+  <h3>6. Retention and deletion</h3>
+  <p>Data is kept until you delete it. Uninstalling the App leaves the database and backups (the DuebellShift or DuebellHours folder in Documents) in place so that business data is not lost; delete the folder when you no longer need it (if it is shared with Duebell Hours, Hours' data is deleted too). The settings file is removed with the App.</p>
+
+  <h3>7. Security</h3>
+  <p>Data is stored only on your device or in a folder you choose, so its security depends on the security measures of your device and network. If you use a shared folder, limit access to the staff in charge of rosters and labour management.</p>
+
+  <h3>8. Children's privacy</h3>
+  <p>The App does not collect information from anyone, including children.</p>
+
+  <h3>9. Changes to this policy</h3>
+  <p>This policy may be updated as needed. The latest version is always published on this page.</p>
+
+  <h3>10. Contact</h3>
+  <p>Questions about this policy or the App: <a href="mailto:G.Works.902@gmail.com">G.Works.902@gmail.com</a></p>
+
+  <footer>&copy; 2026 G-Works &nbsp;&middot;&nbsp; Duebell Shift</footer>
+</div>
+</body>
+</html>
